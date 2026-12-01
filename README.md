@@ -1,5 +1,13 @@
 # AdventOfCode
 
+# 2026
+
+I finished writing stuffs for 2025 wdym :3
+
+## Thoughts on each day
+  - Day 1: the humble counter:
+
+
 # 2025
 
 Updating git fully this year surely 🙏
