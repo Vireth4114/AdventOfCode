@@ -3,25 +3,12 @@ from collections import Counter
 
 program, = useful.get_list_lines("2")
 
-def get_mod6(letter):
-    match letter:
-        case 'r':
-            return 0
-        case 'o':
-            return 1
-        case 'y':
-            return 2
-        case 'g':
-            return 3
-        case 'b':
-            return 4
-        case 'v':
-            return 5
+value = {"r": 0, "o": 1, "y": 2, "g": 3, "b": 4, "v": 5}
 
 def get_score(program):
     res = 0
     for letter in program:
-        delta = (get_mod6(letter) - res) % 6
+        delta = (value[letter] - res) % 6
         if delta == 0: delta = 6
         res += delta
     return res
