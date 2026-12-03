@@ -7,6 +7,7 @@ I finished writing stuffs for 2025 wdym :3
 ## Thoughts on each day
   - Day 1: the humble counter:
   - Day 2: hard to understand for a day 2 wha but silly gold
+  - Day 3: bruteforcing loops till i get it or smth
 
 
 # 2025

@@ -1,5 +1,4 @@
 import useful
-from collections import Counter
 
 program, = useful.get_list_lines("2")
 
