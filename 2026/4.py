@@ -5,12 +5,10 @@ flat_lines = ''.join(lines)
 
 def get_score(barcode):
     for i in range(1, len(barcode)):
-        for n in range(i):
-            if len({barcode[letter] for letter in range(n, len(barcode), i)} - {"?"}) > 1:
-                break
-        else:
+        if all(len({barcode[letter] for letter in range(n, len(barcode), i)} - {"?"}) <= 1
+                    for n in range(i)):
             return i
-    return i + 1
+    return len(barcode)
 
 print(sum(get_score(barcode) for barcode in lines))
 print(get_score(flat_lines))
