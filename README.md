@@ -10,6 +10,7 @@ I finished writing stuffs for 2025 wdym :3
   - Day 3: bruteforcing loops till i get it or smth
   - Day 4: pretty cool blep
   - Day 5: can't wake up too gay
+  - Day 6: mlkjqsdfqsdfmjklqsdfmklj
 
 
 # 2025
