@@ -11,6 +11,8 @@ I finished writing stuffs for 2025 wdym :3
   - Day 4: pretty cool blep
   - Day 5: can't wake up too gay
   - Day 6: mlkjqsdfqsdfmjklqsdfmklj
+  - Day 7: alright i may have cheated a bit through my way, but i learnt how to use linalg so i take this as a win
+  - Day 8: Very cool I like it
 
 
 # 2025
